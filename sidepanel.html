@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <title>AI Quiz Solver</title>
+  <link rel="stylesheet"
+        href="sidepanel.css">
+</head>
+
+<body class="sidepanel-container">
+  <div class="form-section">
+    <div class="form-group">
+      <label for="apiKey"
+             class="form-label">API Key</label>
+      <input type="password"
+             id="apiKey"
+             class="form-input"
+             placeholder="Enter your API key">
+    </div>
+
+    <div class="form-group">
+      <label for="legend"
+             class="form-label">Legend</label>
+      <textarea id="legend"
+                class="form-textarea"
+                rows="4"
+                placeholder="Enter legend"></textarea>
+    </div>
+
+    <div class="form-group">
+      <label for="prompt"
+             class="form-label">Prompt</label>
+      <textarea id="prompt"
+                class="form-textarea"
+                rows="6"
+                placeholder="Enter your prompt"></textarea>
+    </div>
+
+    <button type="button"
+            id="submitBtn"
+            class="submit-btn">
+      Заполнить ответы
+    </button>
+  </div>
+
+  <script type="module"
+          src="sidepanel.js"></script>
+</body>
+
+</html>
